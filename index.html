@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="ContextStore helps people and teams organize connected knowledge and make it useful across their tools." />
+  <title>ContextStore — Legal</title>
+  <style>
+    :root {
+      --bg: #faf9f5;
+      --surface: #ffffff;
+      --text: #141413;
+      --muted: #5e5d59;
+      --faint: #87867f;
+      --border: #e8e6dc;
+      --accent: #c6613f;
+      --accent-hover: #b4532f;
+      --on-accent: #ffffff;
+      --serif: "Tiempos Text", "Source Serif 4", Georgia, "Times New Roman", serif;
+      --sans: "Styrene B", Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+      color-scheme: light;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #262624;
+        --surface: #30302e;
+        --text: #faf9f5;
+        --muted: #c2c0b6;
+        --faint: #9c9a92;
+        --border: #3d3d3a;
+        --accent: #d97757;
+        --accent-hover: #e08a6c;
+        --on-accent: #141413;
+        color-scheme: dark;
+      }
+    }
+
+    * { box-sizing: border-box; }
+    html { height: 100%; }
+    body {
+      min-height: 100%; margin: 0; display: flex; flex-direction: column;
+      background: var(--bg); color: var(--muted); font-family: var(--sans);
+      font-size: 16px; line-height: 1.75; -webkit-font-smoothing: antialiased;
+    }
+    a { color: var(--accent); text-underline-offset: 3px; }
+    a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+
+    .topbar { border-bottom: 1px solid var(--border); }
+    .topbar-inner {
+      max-width: 1040px; margin: 0 auto; padding: 18px 24px;
+      display: flex; justify-content: space-between; align-items: center;
+    }
+    .brand {
+      font-family: var(--serif); font-size: 1.2rem; color: var(--text);
+      text-decoration: none; letter-spacing: -.01em;
+    }
+    .topnav { display: flex; gap: 24px; font-size: .9rem; }
+    .topnav a { color: var(--faint); text-decoration: none; }
+    .topnav a:hover { color: var(--text); }
+
+    main {
+      flex: 1; width: 100%; max-width: 760px; margin: 0 auto;
+      padding: 88px 24px 96px;
+    }
+    h1 {
+      margin: 0 0 28px; font-family: var(--serif); font-weight: 500;
+      font-size: clamp(2.4rem, 6.5vw, 3.8rem); line-height: 1.08;
+      letter-spacing: -.025em; color: var(--text);
+    }
+    p { margin: 0 0 18px; font-size: 1.1rem; max-width: 62ch; }
+
+    .actions { margin: 40px 0 0; }
+    .btn {
+      min-height: 42px; display: inline-flex; align-items: center; justify-content: center;
+      gap: 8px; padding: 9px 16px; border: 1px solid var(--accent);
+      border-radius: 8px; background: var(--accent); color: var(--on-accent);
+      font-size: .88rem; font-weight: 600; line-height: 1.2; text-decoration: none;
+      transition: background .15s ease, border-color .15s ease, transform .15s ease;
+    }
+    .btn:hover { background: var(--accent-hover); border-color: var(--accent-hover); transform: translateY(-1px); }
+    .btn svg { width: 15px; height: 15px; flex: none; }
+
+    .links {
+      margin: 48px 0 0; display: flex; align-items: center;
+      justify-content: center; flex-wrap: wrap; gap: 12px 30px;
+    }
+    .links a {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 4px 0; color: var(--faint); font-family: var(--sans);
+      font-size: .9rem; font-weight: 500; line-height: 1.4;
+      text-decoration: none; transition: color .15s ease;
+    }
+    .links a:hover { color: var(--accent); }
+    .arrow-mark {
+      display: inline-flex; align-items: center; justify-content: center;
+      color: currentColor; transition: transform .15s ease;
+    }
+    .arrow-mark svg { width: 13px; height: 13px; }
+    .links a:hover .arrow-mark { transform: translateX(2px); }
+
+    footer {
+      width: 100%; max-width: 1040px; margin: 0 auto; padding: 24px;
+      border-top: 1px solid var(--border); font-size: .85rem; color: var(--faint);
+    }
+    footer a { color: var(--faint); }
+    footer a:hover { color: var(--text); }
+
+    @media (max-width: 680px) {
+      main { padding-top: 56px; }
+      .links { justify-content: flex-start; gap: 10px 22px; }
+      .topnav { gap: 14px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .btn, .links a, .arrow-mark { transition: none; }
+    }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/">ContextStore</a>
+      <nav class="topnav" aria-label="Legal">
+        <a href="/privacy.html">Privacy</a>
+        <a href="/terms.html">Terms</a>
+        <a href="/security.html">Security</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <h1>Your connected knowledge, in context.</h1>
+    <p>ContextStore helps individuals and teams connect services such as Slack, Notion, Google Drive, Gmail, and GitHub, then organize selected information in a searchable memory workspace. Users can retrieve relevant connected information through ContextStore and compatible assistant clients.</p>
+    <p>Google account data is accessed only after a user authorizes a connection. ContextStore requests read-only Google Drive and Gmail permissions and uses connected data only to provide the features the user requests, as described in our <a href="/privacy.html">Privacy Policy</a>.</p>
+
+    <div class="actions">
+      <a class="btn" href="https://contextstore.oritm.tech">
+        <span>Open ContextStore</span>
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M7 7h10v10" /></svg>
+      </a>
+    </div>
+
+    <nav class="links" aria-label="Legal information">
+      <a href="/privacy.html"><span>Privacy Policy</span><span class="arrow-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6" /></svg></span></a>
+      <a href="/terms.html"><span>Terms of Service</span><span class="arrow-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6" /></svg></span></a>
+      <a href="/security.html"><span>Security Overview</span><span class="arrow-mark" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14m-6-6 6 6-6 6" /></svg></span></a>
+    </nav>
+  </main>
+
+  <footer>ContextStore Trust Center</footer>
+</body>
+</html>
